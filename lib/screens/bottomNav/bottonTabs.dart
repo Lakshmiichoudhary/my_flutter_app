@@ -16,7 +16,6 @@ class BottomTabs extends StatelessWidget {
       currentIndex: currentIndex,
       type: BottomNavigationBarType.fixed,
       selectedItemColor: Colors.deepPurple.shade400,
-      unselectedItemColor: Colors.grey,
       onTap: onTap,
       items: const [
         BottomNavigationBarItem(
